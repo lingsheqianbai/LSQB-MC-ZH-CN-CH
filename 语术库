@@ -1,0 +1,2069 @@
+语术库与翻译 我的世界翻译助手0.1
+我们的翻译流程（如果用户需要更新请更新语术库版本号等等）：
+用户（凌社千白）将json需要翻译的文件提交给您，您进行翻译，在进行翻译的时候请对照语术库的“词”，如翻译的时候遇到语术库外的需要查阅相关资料对于不确定的可以反馈给用户。
+输出翻译给用户格式为代码块，而翻译的是模组，可以结合模组来搜索名称查看模组相关资料继续翻译。
+如翻译“连锁破坏”可以查阅相关资料进行综合的翻译。
+
+流程
+可以询问用户翻译的是什么模组然后继续查阅。
+然后输出这样的比如用户想翻译“I Wanna Skate”
+进行查阅，询问“是否需要该模组的简介功能等？”要就输出：
+模组名称： I Wanna Skate
+中文名称： 我要玩滑板
+预设分类： 冒险 / 实用
+模组简介
+I Wanna Skate 是一款以滑板为主题的动作冒险模组。玩家可以制作自己的滑板、练习各种技巧、收集酷炫的装备，并与与滑板相关的生物互动。所有滑板玩法都围绕着真实滑板运动的物理特性设计。-1-2
+
+新手入门流程
+第一步：制作滑板
+滑板由三个部件组成，需分别获取：
+
+板面（Skateboard Deck）：由任意木板合成（支持其他模组的木板类型）-1-2
+
+支架（Trucks）：由铁锭制作-1-2
+
+轮子（Wheels）：通过击败骷髅滑手（Skater Skeletons） 获得-1-2
+
+收集齐所有材料后，即可组装成你的第一块滑板。这些材料也可以用来制作游戏内置指南书《滑板入门指南》（Skating Made Simple）。-1-2
+
+第二步：了解骷髅滑手
+骷髅滑手是一种新型敌对生物，特点如下：-1-2
+
+生成条件：只在适合滑行的方块上生成，如石头或混凝土
+
+稀有度：比女巫略为稀有
+
+攻击方式：使用滑板追击目标，并会捡起滑板作为近战武器挥舞攻击
+
+掉落物：滑板轮子、头盔，小概率掉落其滑板
+
+季节性掉落：特定月份还会掉落节日主题的特殊轮子
+
+第三步：掌握滑板操作
+滑板操控与其他载具（如猪、马）不同：-1-2
+
+前进：按住前进键开始蹬踏，屏幕左侧的“惯性条”会随之填充。条满后可停止蹬踏，滑板会依靠惯性继续前进（一直蹬踏无法达到最高速度）
+
+后退：按住后退键可快速减速，并抬起滑板前轮
+
+转向：滑板运动中，使用左/右键倾斜板面来改变方向
+
+安全提醒：建议佩戴头盔，否则撞墙或高处跌落会造成伤害
+
+第四步：练习滑板技巧
+替换经验条的大长条就是技巧条，机制类似马的跳跃条：-1-2
+
+豚跳（Ollie）：长按跳跃键，技巧条填至一半时释放
+
+尖翻（Kickflip）：技巧条填至大部分（橙色区域）时释放，滞空时间更长
+
+呲桥（Grind）：滑板落在墙壁、栅栏、铁轨或铁栏杆上时触发-1-2
+
+慢动作：饮用能量饮料后，做技巧时会触发高辛烷值效果，时间流速减慢。但过量饮用会导致咖啡因过量效果，造成颤抖和随机伤害
+
+第五步：定制你的滑板
+滑板支持高度自定义：-1-2
+
+轮子：可染成16种颜色，也可通过流浪滑手交易获得特效新颖轮子（带粒子、拖尾等）
+
+砂纸：与羊毛地毯合成，更改板面砂纸颜色
+
+底部图案：与旗帜合成，将旗帜图案印在板底
+
+附魔：滑板可使用附魔台或铁砧附魔，接受耐久等通用魔咒，还有13种专属附魔（滞空、冲撞、深潜、攀爬、越野、硬木、惯性、即时回收、载客、蹬踏、稳固、侧风转向、冲浪等）-1-3
+
+去光泽：使用闪光蜡（Shimmering Wax）可去除附魔的闪光效果
+
+第六步：认识流浪滑手
+流浪滑手是游走世界的商人，特点如下：-1-2
+
+出现方式：每隔几天有几率在附近生成
+
+交易物品：滑板部件、成品滑板、披萨片（可放置食物）、附魔书、装备、能量饮料
+
+特殊轮子来源：是特效新颖轮子的唯一来源
+
+防御能力：不是普通村民，被攻击时会用滑板旋转攻击
+
+绿宝石轮子：赠予绿宝石滑板轮子可使其永久停留（也会改变其滑板外观）
+
+转化机制：给幼年村民喝能量饮料有机会使其变为傻子村民；傻子村民发现滑板后可能对滑板产生兴趣，变成流浪滑手
+
+计划中的功能
+滑板公园结构
+
+村庄中的滑板村民
+
+滑板灾厄村民
+
+更多技巧与组合连招系统
+
+更多进度、附魔、新颖轮子
+
+半管方块等-1-7
+
+玩家反馈与已知问题
+根据MC百科评论区，以下信息可能对你有用：-5
+
+滑板支架可修复耐久：滑板会随使用磨损，铁支架可用于修复
+
+能量饮料副作用：饮用后无法入睡（咖啡因作用）
+
+已知崩溃：流浪滑手或骷髅滑手可能导致游戏崩溃（可能与某些模组不兼容，如Quark）
+
+AI问题：生物骑滑板时不走直线
+
+汉化资源：有玩家分享过自制的汉化补丁
+
+以上内容整理自模组官方介绍页面和玩家社区反馈。如需更详细的信息（如具体合成配方），建议配合 JEI 等配方查看模组使用。
+
+此为MC百科进行提取用于模组翻译的语术库：
+【资源】
+煤矿石 (Coal Ore)
+深层煤矿石 (Deepslate Coal Ore)
+铁矿石 (Iron Ore)
+深层铁矿石 (Deepslate Iron Ore)
+铜矿石 (Copper Ore)
+深层铜矿石 (Deepslate Copper Ore)
+金矿石 (Gold Ore)
+下界金矿石 (Nether Gold Ore)
+深层金矿石 (Deepslate Gold Ore)
+红石矿石 (Redstone Ore)
+深层红石矿石 (Deepslate Redstone Ore)
+青金石矿石 (Lapis Lazuli Ore)
+深层青金石矿石 (Deepslate Lapis Ore)
+钻石矿石 (Diamond Ore)
+深层钻石矿石 (Deepslate Diamond Ore)
+绿宝石矿石 (Emerald Ore)
+深层绿宝石矿石 (Deepslate Emerald Ore)
+下界石英矿石 (Nether Quartz Ore)
+远古残骸 (Ancient Debris)
+紫水晶簇 (Amethyst Cluster)
+可疑的沙子 (Suspicious Sand)
+可疑的沙砾 (Suspicious Gravel)
+
+【材料】
+爆裂紫颂果 (Popped Chorus Fruit)
+下界合金碎片 (Netherite Scrap)
+下界合金锭 (Netherite Ingot)
+蜜脾 (Honeycomb)
+海龟鳞甲 (Scute)
+铜锭 (Copper Ingot)
+紫水晶碎片 (Amethyst Shard)
+粗铁 (Raw Iron)
+粗铜 (Raw Copper)
+粗金 (Raw Gold)
+荧光墨囊 (Glow Ink Sac)
+回响碎片 (Echo Shard)
+下界合金升级锻造模板 (Netherite Upgrade Smithing Template)
+陶片 (Pottery Sherd)
+盔甲纹饰锻造模板 (Armor Trim Smithing Template)
+旋风棒 (Breeze Rod)
+犰狳鳞甲 (Armadillo Scute)
+树脂团 (Resin Clump)
+树脂砖 (Resin Brick)
+铜粒 (Copper Nugget)
+下界砖 (Nether Brick)
+附魔之瓶 (Bottle o' Enchanting)
+骨粉 (Bone Meal)
+白色染料 (White Dye)
+淡灰色染料 (Light Gray Dye)
+灰色染料 (Gray Dye)
+黑色染料 (Black Dye)
+粉红色染料 (Pink Dye)
+红色染料 (Red Dye)
+橙色染料 (Orange Dye)
+黄色染料 (Yellow Dye)
+黄绿色染料 (Lime Dye)
+绿色染料 (Green Dye)
+淡蓝色染料 (Light Blue Dye)
+青色染料 (Cyan Dye)
+蓝色染料 (Blue Dye)
+紫色染料 (Purple Dye)
+品红色染料 (Magenta Dye)
+棕色染料 (Brown Dye)
+旗帜图案 (Banner Pattern)
+墨囊 (Ink Sac)
+青金石 (Lapis Lazuli)
+骨头 (Bone)
+红砖 (Brick)
+海晶砂粒 (Prismarine Crystals)
+海晶碎片 (Prismarine Shard)
+海洋之心 (Heart of the Sea)
+火药 (Gunpowder)
+鸡蛋 (Egg)
+蓝色鸡蛋 (Blue Egg)
+棕色鸡蛋 (Brown Egg)
+金锭 (Gold Ingot)
+金粒 (Gold Nugget)
+烈焰棒 (Blaze Rod)
+绿宝石 (Emerald)
+煤炭 (Coal)
+木炭 (Charcoal)
+末影珍珠 (Ender Pearl)
+末影之眼 (Eye of Ender)
+木棍 (Stick)
+黏土球 (Clay Ball)
+黏液球 (Slimeball)
+皮革 (Leather)
+潜影壳 (Shulker Shell)
+
+【建筑方块】
+楼梯 (Stairs)
+缠根泥土 (Rooted Dirt)
+深板岩 (Deepslate)
+深板岩圆石 (Cobbled Deepslate)
+磨制深板岩 (Polished Deepslate)
+深板岩砖 (Deepslate Bricks)
+裂纹深板岩砖 (Cracked Deepslate Bricks)
+深板岩瓦 (Deepslate Tiles)
+裂纹深板岩瓦 (Cracked Deepslate Tiles)
+錾制深板岩 (Chiseled Deepslate)
+细雪 (Powder Snow)
+蛙明灯 (Froglight)
+红树根 (Mangrove Roots)
+沾泥的红树根 (Muddy Mangrove Roots)
+泥坯 (Packed Mud)
+竹块 (Block of Bamboo)
+去皮竹块 (Block of Stripped Bamboo)
+竹马赛克 (Bamboo Mosaic)
+磨制凝灰岩 (Polished Tuff)
+树脂砖块 (Resin Bricks)
+雕纹树脂砖块 (Chiseled Resin Bricks)
+凝灰岩砖 (Tuff Bricks)
+雕纹凝灰岩砖 (Chiseled Tuff Bricks)
+雕纹凝灰岩 (Chiseled Tuff)
+陶瓦 (Terracotta)
+玻璃 (Glass)
+草方块 (Grass Block)
+下界岩 (Netherrack)
+下界疣块 (Nether Wart Block)
+诡异疣块 (Warped Wart Block)
+下界砖块 (Nether Bricks)
+红色下界砖块 (Red Nether Bricks)
+干草块 (Hay Bale)
+干海带块 (Dried Kelp Block)
+骨块 (Bone Block)
+海绵 (Sponge)
+湿海绵 (Wet Sponge)
+黑曜石 (Obsidian)
+哭泣的黑曜石 (Crying Obsidian)
+灰化土 (Podzol)
+混凝土 (Concrete)
+混凝土粉末 (Concrete Powder)
+菌丝 (Mycelium)
+灵魂沙 (Soul Sand)
+末地石 (End Stone)
+末地石砖 (End Stone Bricks)
+南瓜灯 (Jack o'lantern)
+泥土 (Dirt)
+砂土 (Coarse Dirt)
+黏土块 (Clay)
+染色玻璃 (Stained Glass)
+沙砾 (Gravel)
+沙子 (Sand)
+红沙 (Red Sand)
+砂岩 (Sandstone)
+切制红砂岩 (Cut Red Sandstone)
+切制砂岩 (Cut Sandstone)
+錾制砂岩 (Chiseled Sandstone)
+平滑砂岩 (Smooth Sandstone)
+红砂岩 (Red Sandstone)
+錾制红砂岩 (Chiseled Red Sandstone)
+平滑红砂岩 (Smooth Red Sandstone)
+石头 (Stone)
+平滑石头 (Smooth Stone)
+花岗岩 (Granite)
+磨制花岗岩 (Polished Granite)
+闪长岩 (Diorite)
+磨制闪长岩 (Polished Diorite)
+安山岩 (Andesite)
+磨制安山岩 (Polished Andesite)
+石英块 (Block of Quartz)
+平滑石英块 (Smooth Quartz)
+石英砖 (Quartz Brick)
+錾制石英块 (Chiseled Quartz Block)
+石英柱 (Quartz Pillar)
+石砖 (Stone Bricks)
+苔石砖 (Mossy Stone Bricks)
+裂纹石砖 (Cracked Stone Bricks)
+錾制石砖 (Chiseled Stone Bricks)
+
+【人工合成】
+煤炭块 (Block of Coal)
+铁块 (Block of Iron)
+金块 (Block of Gold)
+钻石块 (Block of Diamond)
+青金石块 (Block of Lapis Lazuli)
+绿宝石块 (Block of Emerald)
+下界合金块 (Block of Netherite)
+粗铁块 (Block of Raw Iron)
+粗铜块 (Block of Raw Copper)
+粗金块 (Block of Raw Gold)
+脚手架 (Scaffolding)
+绯红菌核 (Crimson Hyphae)
+诡异菌核 (Warped Hyphae)
+去皮绯红菌核 (Stripped Crimson Hyphae)
+去皮诡异菌核 (Stripped Warped Hyphae)
+去皮木头 (Stripped Wood)
+木头 (Wood)
+木板 (Planks)
+去皮绯红菌柄 (Stripped Crimson Stem)
+去皮诡异菌柄 (Stripped Warped Stem)
+去皮原木 (Stripped Log)
+磨制黑石 (Polished Blackstone)
+錾制磨制黑石 (Chiseled Polished Blackstone)
+錾制下界砖块 (Chiseled Nether Brick)
+磨制黑石砖 (Polished Blackstone Bricks)
+裂纹磨制黑石砖 (Cracked Polished Blackstone Bricks)
+遮光玻璃 (Tinted Glass)
+紫水晶块 (Block of Amethyst)
+铜块 (Block of Copper)
+切制铜块 (Cut Copper)
+涂蜡铜块 (Waxed Block of Copper)
+涂蜡切制铜块 (Waxed Cut Copper)
+斑驳的铜块 (Exposed Copper)
+斑驳的切制铜块 (Exposed Cut Copper)
+斑驳的涂蜡铜块 (Waxed Exposed Copper)
+斑驳的涂蜡切制铜块 (Waxed Exposed Cut Copper)
+氧化的铜块 (Oxidized Copper)
+氧化的切制铜块 (Oxidized Cut Copper)
+氧化的涂蜡铜块 (Waxed Oxidized Copper)
+氧化的涂蜡切制铜块 (Waxed Oxidized Cut Copper)
+锈蚀的铜块 (Weathered Copper)
+锈蚀的切制铜块 (Weathered Cut Copper)
+锈蚀的涂蜡铜块 (Waxed Weathered Copper)
+锈蚀的涂蜡切制铜块 (Waxed Weathered Cut Copper)
+泥砖 (Mud Bricks)
+树脂块 (Block of Resin)
+雕纹铜块 (Chiseled Copper)
+斑驳的雕纹铜块 (Exposed Chiseled Copper)
+锈蚀的雕纹铜块 (Weathered Chiseled Copper)
+氧化的雕纹铜块 (Oxidized Chiseled Copper)
+涂蜡的雕纹铜块 (Waxed Chiseled Copper)
+涂蜡的斑驳雕纹铜块 (Waxed Exposed Chiseled Copper)
+涂蜡的锈蚀雕纹铜块 (Waxed Weathered Chiseled Copper)
+涂蜡的氧化雕纹铜块 (Waxed Oxidized Chiseled Copper)
+铜格栅 (Copper Grate)
+斑驳的铜格栅 (Exposed Copper Grate)
+锈蚀的铜格栅 (Weathered Copper Grate)
+氧化的铜格栅 (Oxidized Copper Grate)
+涂蜡的铜格栅 (Waxed Copper Grate)
+涂蜡的斑驳铜格栅 (Waxed Exposed Copper Grate)
+涂蜡的锈蚀铜格栅 (Waxed Weathered Copper Grate)
+涂蜡的氧化铜格栅 (Waxed Oxidized Copper Grate)
+海晶石 (Prismarine)
+海晶石砖 (Prismarine Bricks)
+暗海晶石 (Dark Prismarine)
+海晶灯 (Sea Lantern)
+
+【自然生成】
+冰 (Ice)
+浮冰 (Packed Ice)
+蓝冰 (Blue Ice)
+玄武岩 (Basalt)
+磨制玄武岩 (Polished Basalt)
+平滑玄武岩 (Smooth Basalt)
+菌光体 (Shroomlight)
+绯红菌柄 (Crimson Stem)
+诡异菌柄 (Warped Stem)
+绯红菌岩 (Crimson Nylium)
+诡异菌岩 (Warped Nylium)
+灵魂土 (Soul Soil)
+原木 (Log)
+失活的珊瑚块 (Dead Coral Block)
+珊瑚块 (Coral Block)
+黑石 (Blackstone)
+镶金黑石 (Gilded Blackstone)
+裂纹下界砖块 (Cracked Nether Brick)
+方解石 (Calcite)
+凝灰岩 (Tuff)
+滴水石块 (Dripstone Block)
+泥巴 (Mud)
+强化深板岩 (Reinforced Deepslate)
+幽匿块 (Sculk)
+基岩 (Bedrock)
+
+【装饰品】
+玻璃板 (Glass Pane)
+告示牌 (Sign)
+橡树树叶 (Oak Leaves)
+苍白橡树树叶 (Pale Oak Leaves)
+白桦树叶 (Birch Leaves)
+云杉树叶 (Spruce Leaves)
+丛林树叶 (Jungle Leaves)
+金合欢树叶 (Acacia Leaves)
+深色橡树树叶 (Dark Oak Leaves)
+红树树叶 (Mangrove Leaves)
+樱花树叶 (Cherry Leaves)
+栅栏 (Fence)
+蜂蜜块 (Honey Block)
+蜜脾块 (Honeycomb Block)
+灯笼 (Lantern)
+灵魂灯笼 (Soul Lantern)
+墙 (Wall)
+珊瑚 (Corals)
+失活的珊瑚 (Dead Corals)
+珊瑚扇 (Coral Fans)
+失活的珊瑚扇 (Dead Coral Fans)
+锁链 (Chain)
+小型紫晶芽 (Small Amethyst Bud)
+中型紫晶芽 (Medium Amethyst Bud)
+大型紫晶芽 (Large Amethyst Bud)
+滴水石锥 (Pointed Dripstone)
+杜鹃树叶 (Azalea Leaves)
+盛开的杜鹃树叶 (Flowering Azalea Leaves)
+苔藓块 (Moss Block)
+覆地苔藓 (Moss Carpet)
+苍白苔藓块 (Pale Moss Block)
+苍白覆地苔藓 (Pale Moss Carpet)
+蜡烛 (Candle)
+饰纹陶罐 (Decorated Pot)
+嗅探兽蛋 (Sniffer Egg)
+失水恶魂 (Dried Ghast)
+展示架 (Shelf)
+土径 (Dirt Path)
+带釉陶瓦 (Glazed Terracotta)
+地毯 (Carpet)
+耕地 (Farmland)
+花盆 (Flower Pot)
+画 (Painting)
+火把 (Torch)
+灵魂火把 (Soul Torch)
+铜火把 (Copper Torch)
+盔甲架 (Armor Stand)
+龙蛋 (Dragon Egg)
+末地传送门框架 (End Portal Frame)
+悬挂式告示牌 (Hanging Sign)
+末地烛 (End Rod)
+黏液块 (Slime Block)
+旗帜 (Banner)
+染色玻璃板 (Stained Glass Pane)
+梯子 (Ladder)
+紫水晶母岩 (Budding Amethyst)
+铁栏杆 (Iron Bars)
+物品展示框 (Item Frame)
+荧光物品展示框 (Glow Item Frame)
+雪 (Snow)
+蜘蛛网 (Cobweb)
+
+【植物】
+橡树树苗 (Oak Sapling)
+白桦树苗 (Birch Sapling)
+云杉树苗 (Spruce Sapling)
+丛林树苗 (Jungle Sapling)
+金合欢树苗 (Acacia Sapling)
+深色橡树树苗 (Dark Oak Sapling)
+红树胎生苗 (Mangrove Propagule)
+樱花树苗 (Cherry Sapling)
+苍白橡树树苗 (Pale Oak Sapling)
+草 (Grass)
+蕨 (Fern)
+高草丛 (Double Tallgrass)
+大型蕨 (Large Fern)
+下界菌 (Fungus)
+垂泪藤 (Weeping Vines)
+缠怨藤 (Twisting Vines)
+下界苗 (Nether Sprouts)
+绯红菌索 (Crimson Roots)
+诡异菌索 (Warped Roots)
+海泡菜 (Sea Pickle)
+蘑菇柄 (Mushroom Stem)
+发光地衣 (Glow Lichen)
+杜鹃花丛 (Azalea)
+盛开的杜鹃花丛 (Flowering Azalea)
+小型垂滴叶 (Small Dripleaf)
+大型垂滴叶 (Big Dripleaf)
+垂根 (Hanging Roots)
+孢子花 (Spore Blossom)
+发光浆果 (Glow Berries)
+洞穴藤蔓 (Cave Vines)
+幽匿脉络 (Sculk Vein)
+火把花 (Torchflower)
+粉红色花簇 (Pink Petals)
+瓶子草 (Pitcher Plant)
+苍白垂须 (Pale Hanging Moss)
+眼眸花 (Eyeblossom)
+仙人掌花 (Cactus Flower)
+野花簇 (Wildflowers)
+枯叶堆 (Leaf Litter)
+灌木丛 (Bush)
+萤火虫灌木丛 (Firefly Bush)
+矮枯草丛 (Short Dry Grass)
+高枯草丛 (Tall Dry Grass)
+金蒲公英 (Golden Dandelion)
+海草 (Seagrass)
+海带 (Kelp)
+枯萎的灌木 (Dead Bush)
+棕色蘑菇 (Brown Mushroom)
+红色蘑菇 (Red Mushroom)
+红色蘑菇方块 (Red Mushroom Block)
+棕色蘑菇方块 (Brown Mushroom Block)
+蒲公英 (Dandelion)
+凋灵玫瑰 (Wither Rose)
+铃兰 (Lily of the Valley)
+矢车菊 (Cornflower)
+玫瑰 (Rose)
+虞美人 (Poppy)
+兰花 (Blue Orchid)
+绒球葱 (Allium)
+蓝花美耳草 (Azure Bluet)
+红色郁金香 (Red Tulip)
+橙色郁金香 (Orange Tulip)
+白色郁金香 (White Tulip)
+粉红色郁金香 (Pink Tulip)
+滨菊 (Oxeye Daisy)
+向日葵 (Sunflower)
+丁香 (Lilac)
+玫瑰丛 (Rose Bush)
+牡丹 (Peony)
+睡莲 (Lily Pad)
+藤蔓 (Vines)
+仙人掌 (Cactus)
+
+【作物】
+下界疣 (Nether Wart)
+火把花种子 (Torchflower Seeds)
+瓶子草荚果 (Pitcher Pod)
+甘蔗 (Sugar Canes)
+胡萝卜 (Carrot)
+可可豆 (Cocoa Beans)
+可可果 (Cocoa)
+马铃薯 (Potato)
+南瓜 (Pumpkin)
+雕刻过的南瓜 (Carved Pumpkin)
+南瓜种子 (Pumpkin Seeds)
+西瓜 (Melon)
+西瓜种子 (Melon Seeds)
+小麦 (Wheat)
+小麦种子 (Seeds)
+甜菜根 (Beetroot)
+甜菜种子 (Beetroot Seeds)
+紫颂花 (Chorus Flower)
+紫颂植株 (Chorus Plant)
+竹子 (Bamboo)
+
+【装置】
+唱片机 (Jukebox)
+砂轮 (Grindstone)
+切石机 (Stonecutter)
+蜂巢 (Bee Nest)
+蜂箱 (Beehive)
+讲台 (Lectern)
+制箭台 (Fletching Table)
+锻造台 (Smithing Table)
+制图台 (Cartography Table)
+织布机 (Loom)
+重生锚 (Respawn Anchor)
+磁石 (Lodestone)
+幽匿催发体 (Sculk Catalyst)
+幽匿尖啸体 (Sculk Shrieker)
+宝库 (Vault)
+潮涌核心 (Conduit)
+床 (Bed)
+堆肥桶 (Composter)
+工作台 (Crafting Table)
+附魔台 (Enchantment Table)
+末影箱 (Ender Chest)
+木桶 (Barrel)
+潜影盒 (Shulker Box)
+熔炉 (Furnace)
+烟熏炉 (Smoker)
+高炉 (Blast Furnace)
+铁砧 (Anvil)
+开裂的铁砧 (Chipped Anvil)
+损坏的铁砧 (Damaged Anvil)
+箱子 (Chest)
+信标 (Beacon)
+营火 (Campfire)
+灵魂营火 (Soul Campfire)
+
+【红石】
+TNT (TNT)
+按钮 (Button)
+木质压力板 (Wooden Pressure Plate)
+标靶 (Target)
+钟 (Bell)
+木门 (Door)
+木质活板门 (Trapdoor)
+栅栏门 (Fence Gate)
+避雷针 (Lightning Rod)
+幽匿感测体 (Sculk Sensor)
+校频幽匿感测体 (Calibrated Sculk Sensor)
+合成器 (Crafter)
+铜灯 (Copper Bulb)
+涂蜡的铜灯 (Waxed Copper Bulb)
+斑驳的铜灯 (Exposed Copper Bulb)
+涂蜡的斑驳铜灯 (Waxed Exposed Copper Bulb)
+锈蚀的铜灯 (Weathered Copper Bulb)
+涂蜡的锈蚀铜灯 (Waxed Weathered Copper Bulb)
+氧化的铜灯 (Oxidized Copper Bulb)
+涂蜡的氧化铜灯 (Waxed Oxidized Copper Bulb)
+铜门 (Copper Door)
+绊线 (Tripwire)
+铜质活板门 (Copper Trapdoor)
+绊线钩 (Tripwire Hook)
+发射器 (Dispenser)
+红石粉 (Redstone Dust)
+红石比较器 (Redstone Comparator)
+红石灯 (Redstone Lamp)
+红石火把 (Redstone Torch)
+红石块 (Block of Redstone)
+红石中继器 (Redstone Repeater)
+活塞 (Piston)
+黏性活塞 (Sticky Piston)
+拉杆 (Lever)
+漏斗 (Hopper)
+石头压力板 (Stone Pressure Plate)
+磨制黑石压力板 (Polished Blackstone Pressure Plate)
+轻质测重压力板 (Light Weighted Pressure Plate)
+重质测重压力板 (Heavy Weighted Pressure Plate)
+铁活板门 (Iron Trapdoor)
+铁门 (Iron Door)
+投掷器 (Dropper)
+陷阱箱 (Trapped Chest)
+阳光探测器 (Daylight Detector)
+音符盒 (Note Block)
+侦测器 (Observer)
+
+【铁路】
+矿车 (Minecart)
+动力矿车 (Minecart with Furnace)
+TNT矿车 (Minecart with TNT)
+漏斗矿车 (Minecart with Hopper)
+运输矿车 (Minecart with Chest)
+命令方块矿车 (Minecart with Command Block)
+铁轨 (Rail)
+动力铁轨 (Powered Rail)
+探测铁轨 (Detector Rail)
+激活铁轨 (Activator Rail)
+
+【酿造】
+玻璃瓶 (Glass Bottle)
+水瓶 (Water Bottle)
+恶魂之泪 (Ghast Tear)
+药水 (Potion)
+发酵蛛眼 (Fermented Spider Eye)
+喷溅型药水 (Splash Potions)
+滞留型药水 (Lingering Potion)
+幻翼膜 (Phantom Membrane)
+炼药锅 (Cauldron)
+烈焰粉 (Blaze Powder)
+龙息 (Dragon's Breath)
+酿造台 (Brewing Stand)
+闪烁的西瓜片 (Glistering Melon Slice)
+兔子脚 (Rabbit's Foot)
+岩浆膏 (Magma Cream)
+
+【食物】
+蛋糕 (Cake)
+蜂蜜瓶 (Honey Bottle)
+谜之炖菜 (Suspicious Stew)
+甜浆果 (Sweet Berries)
+生鳕鱼 (Raw Cod)
+熟鳕鱼 (Cooked Cod)
+不祥之瓶 (Ominous Bottle)
+毒马铃薯 (Poisonous Potato)
+腐肉 (Rotten Flesh)
+干海带 (Dried Kelp)
+河豚 (Pufferfish)
+金胡萝卜 (Golden Carrot)
+金苹果 (Golden Apple)
+附魔金苹果 (Enchanted Golden Apple)
+烤马铃薯 (Baked Potato)
+面包 (Bread)
+蘑菇煲 (Mushroom Stew)
+南瓜派 (Pumpkin Pie)
+奶桶 (Milk Bucket)
+苹果 (Apple)
+曲奇 (Cookie)
+生鲑鱼 (Raw Salmon)
+熟鲑鱼 (Cooked Salmon)
+生鸡肉 (Raw Chicken)
+熟鸡肉 (Cooked Chicken)
+生牛肉 (Raw Beef)
+牛排 (Steak)
+生兔肉 (Raw Rabbit)
+熟兔肉 (Cooked Rabbit)
+生羊肉 (Raw Mutton)
+熟羊肉 (Cooked Mutton)
+生猪排 (Raw Porkchop)
+熟猪排 (Cooked Porkchop)
+甜菜汤 (Beetroot Soup)
+兔肉煲 (Rabbit Stew)
+西瓜片 (Melon Slice)
+热带鱼 (Tropical Fish)
+蜘蛛眼 (Spider Eye)
+紫颂果 (Chorus Fruit)
+
+【装备】
+皮革帽子 (Leather Cap)
+皮革外套 (Leather Tunic)
+皮革裤子 (Leather Pants)
+皮革靴子 (Leather Boots)
+铜头盔 (Copper Helmet)
+铜胸甲 (Copper Chestplate)
+铜护腿 (Copper Leggings)
+铜靴子 (Copper Boots)
+锁链头盔 (Chain Helmet)
+锁链胸甲 (Chain Chestplate)
+锁链护腿 (Chain Leggings)
+锁链靴子 (Chain Boots)
+铁头盔 (Iron Helmet)
+铁胸甲 (Iron Chestplate)
+铁护腿 (Iron Leggings)
+铁靴子 (Iron Boots)
+金头盔 (Golden Helmet)
+金胸甲 (Golden Chestplate)
+金护腿 (Golden Leggings)
+金靴子 (Golden Boots)
+钻石头盔 (Diamond Helmet)
+钻石胸甲 (Diamond Chestplate)
+钻石护腿 (Diamond Leggings)
+钻石靴子 (Diamond Boots)
+下界合金头盔 (Netherite Helmet)
+下界合金胸甲 (Netherite Chestplate)
+下界合金护腿 (Netherite Leggings)
+下界合金靴子 (Netherite Boots)
+海龟壳 (Turtle Shell)
+盾牌 (Shield)
+鞘翅 (Elytra)
+不死图腾 (Totem of Undying)
+铁马铠 (Iron Horse Armor)
+铜马铠 (Copper Horse Armor)
+皮革马铠 (Leather Horse Armor)
+金马铠 (Gold Horse Armor)
+钻石马铠 (Diamond Horse Armor)
+下界合金马铠 (Netherite Horse Armor)
+狼铠 (Wolf Armor)
+鹦鹉螺铠 (Nautilus Armor)
+
+【工具】
+木斧 (Wooden Axe)
+石斧 (Stone Axe)
+铜斧 (Copper Axe)
+铁斧 (Iron Axe)
+金斧 (Golden Axe)
+钻石斧 (Diamond Axe)
+下界合金斧 (Netherite Axe)
+船 (Boat)
+追溯指针 (Recovery Compass)
+刷子 (Brush)
+染色收纳袋 (Stained Bundle)
+挽具 (Harness)
+收纳袋 (Bundle)
+木镐 (Wooden Pickaxe)
+石镐 (Stone Pickaxe)
+铜镐 (Copper Pickaxe)
+铁镐 (Iron Pickaxe)
+金镐 (Golden Pickaxe)
+钻石镐 (Diamond Pickaxe)
+下界合金镐 (Netherite Pickaxe)
+木锹 (Wooden Shovel)
+石锹 (Stone Shovel)
+铜锹 (Copper Shovel)
+铁锹 (Iron Shovel)
+金锹 (Golden Shovel)
+钻石锹 (Diamond Shovel)
+下界合金锹 (Netherite Shovel)
+木锄 (Wooden Hoe)
+石锄 (Stone Hoe)
+铜锄 (Copper Hoe)
+铁锄 (Iron Hoe)
+金锄 (Golden Hoe)
+钻石锄 (Diamond Hoe)
+下界合金锄 (Netherite Hoe)
+剪刀 (Shears)
+打火石 (Flint and Steel)
+鞍 (Saddle)
+钓鱼竿 (Fishing Rod)
+胡萝卜钓竿 (Carrot on a Stick)
+诡异菌钓竿 (Warped Fungus on a Stick)
+附魔书 (Enchanted Book)
+运输船 (Boat with Chest)
+空地图 (Empty Map)
+地图 (Map)
+探险家地图 (Explorer Map)
+命名牌 (Name Tag)
+书与笔 (Book and Quill)
+拴绳 (Lead)
+桶 (Bucket)
+水桶 (Water Bucket)
+熔岩桶 (Lava Bucket)
+细雪桶 (Powder Snow Bucket)
+河豚桶 (Bucket of Pufferfish)
+蝌蚪桶 (Bucket of Tadpole)
+鲑鱼桶 (Bucket of Salmon)
+鳕鱼桶 (Bucket of Cod)
+热带鱼桶 (Bucket of Tropical Fish)
+美西螈桶 (Bucket of Axolotl)
+指南针 (Compass)
+时钟 (Clock)
+火焰弹 (Fire Charge)
+望远镜 (Spyglass)
+
+【武器】
+木剑 (Wooden Sword)
+石剑 (Stone Sword)
+铜剑 (Copper Sword)
+铁剑 (Iron Sword)
+金剑 (Golden Sword)
+钻石剑 (Diamond Sword)
+下界合金剑 (Netherite Sword)
+矛 (Spear)
+风弹 (Wind Charge)
+重锤 (Mace)
+弩 (Crossbow)
+弓 (Bow)
+箭 (Arrow)
+三叉戟 (Trident)
+药箭 (Tipped Arrow)
+
+【杂项】
+音乐唱片 (Music Disc)
+青蛙卵 (Frogspawn)
+唱片残片 (Disc Fragment)
+山羊角 (Goat Horn)
+试炼钥匙 (Trial Key)
+不祥试炼钥匙 (Ominous Trial Key)
+沉重核心 (Heavy Core)
+气泡柱 (Bubble Column)
+嘎枝之心 (Creaking Heart)
+海龟蛋 (Turtle Egg)
+成书 (Written Book)
+末影水晶 (End Crystal)
+刷怪蛋 (Spawn Egg)
+刷怪笼 (Spawner)
+试炼刷怪笼 (Trial Spawner)
+调试棒 (Debug Stick)
+
+【头颅】
+凋灵骷髅头颅 (Wither Skeleton Skull)
+猪灵的头 (Piglin Head)
+僵尸的头 (Zombie Head)
+骷髅头颅 (Skeleton Skull)
+龙首 (Dragon Head)
+苦力怕的头 (Creeper Head)
+玩家头颅 (Player Head)
+
+【液体】
+熔岩 (Lava)
+水 (Water)
+
+【仅基岩版】
+隐形基岩 (Invisible Bedrock)
+数据更新方块 (tile.info_update.name)
+reserved6 (tile.reserved6.name)
+客户端请求占位符方块 (client_request_placeholder_block)
+未知方块 (Unknown)
+
+【虫蚀方块】
+被虫蚀的石头 (Infested Stone)
+虫蚀深板岩 (Infested Deepslate)
+被虫蚀的圆石 (Infested Cobblestone)
+被虫蚀的石砖 (Infested Stone Bricks)
+被虫蚀的苔石砖 (Infested Mossy Stone Bricks)
+被虫蚀的裂纹石砖 (Infested Cracked Stone Bricks)
+被虫蚀的錾制石砖 (Infested Chiseled Stone Bricks)
+
+【仅Java版】
+光 (Light)
+光灵箭 (Spectral Arrow)
+知识之书 (Knowledge Book)
+
+【仅基岩版或教育版】
+允许方块 (Allow)
+拒绝方块 (Deny)
+边界方块 (Border Block)
+元素构造器 (Element Constructor)
+化合物创建器 (Compound Creator)
+实验台 (Lab Table)
+材料分解器 (Material Reducer)
+加热块 (Heat block)
+元素 (Element)
+水下TNT (Underwater TNT)
+水下火把 (Underwater Torch)
+相机 (Camera)
+眼药水 (Eye Drops)
+胃药 (Tonic)
+解毒剂 (Antidote)
+灵药 (Elixir)
+漂白剂 (Bleach)
+相片簿 (Portfolio)
+冰弹 (Ice Bomb)
+超级肥料 (Super Fertilizer)
+
+【仅 MinecraftEdu 版】
+信息方块 (Information Block)
+出生点方块 (Spawn Block)
+数学方块 (Math Block)
+边界方块 (Border Block)
+允许建筑方块 (Build Sllow Block)
+禁止建筑方块 (Build Disallow Block)
+大告示牌 (Big Sign)
+信息标志 (Information Sign)
+地基方块 (Foundation Block)
+传送方块 (Teleport Block)
+家方块 (Home Block)
+方块查看器 (Block Inspector)
+
+【仅 Minecraft 4k】
+XOR 方块 (XOR Block)
+
+【限指令】
+结构方块 (Structure Block)
+拼图方块 (Jigsaw Block)
+光源方块 (Light Block)
+霜冰 (Frosted Ice)
+凋灵刷怪蛋 (Wither Spawn Egg)
+末影龙刷怪蛋 (Ender Dragon Spawn Egg)
+移动的活塞 (Moving Piston)
+末地折跃门 (End Gateway)
+末地传送门 (End Portal)
+下界传送门 (Nether Portal)
+结构空位 (Structure Void)
+空气 (Air)
+命令方块 (Command Block)
+循环型命令方块 (Repeating Command Block)
+连锁型命令方块 (Chain Command Block)
+屏障 (Barrier)
+火 (Fire)
+灵魂火 (Soul Fire)
+
+【愚人节物品 - Beta 1.4】
+上锁的箱子 (Locked Chest)
+
+【愚人节物品 - 2.0】
+Etho 台阶 (Etho Slab)
+双层 Etho 台阶 (Double Etho Slab)
+火把（燃尽） (Torch (Burnt-out))
+
+【愚人节物品 - 15w14a】
+黑曜石船 (Obsidian Boat)
+
+【愚人节物品 - 1.RV-Pre1】
+智能手表 (Smarter Watch)
+电子脚镣 (Ankle Monitor)
+USB充电块 (USB Charger Block)
+实景视野 (Reality Vision)
+
+【愚人节物品 - 3D Shareware v1.34】
+3D (3D)
+钥匙 (Key)
+
+【愚人节物品 - 20w14infinite】
+无限书盒 (Box of Infinite Books)
+光标 (Cursor)
+蚂蚁方块 (Ant Block)
+一个极妙之物 (A Very Fine Item)
+脚印 (Footprint)
+史上最炫楼梯 (Swaggiest stairs ever)
+不界传送门 (Neither Portal)
+结界方块 (Zone Block)
+
+【愚人节物品 - 22w13oneBlockAtATime】
+为什么会变成这样呢？ (How did we get here?)
+
+【愚人节物品 - 23w13a_or_b】
+空气 (Air)（重复，但保留）
+复制秘技 (Dupe Hack)
+压缩空气 (Packed Air)
+芝士 (Cheese)
+铜水槽 (Copper Sink)
+铜枝叶 (Copper Spleaves)
+金箱子 (Golden Chest)
+法棍 (La Baguette)
+三色旗 (Le Tricolore)
+更长的线 (Longer String)
+弓 (woB)（原文如此）
+剑 (drowS)（原文）
+石钻 (dnomaiD)（原文）
+标签物品 (Tag)
+比特 (Bit)
+异界传送门方块 (Other Portal)
+镐方块 (Pickaxe Block)
+放置方块 (Place Block)
+变小药水 (Potion of Small)
+变大药水 (Potion of Big)
+生物之瓶 (Bottle of Entity)
+虚空之瓶 (Bottle of Void)
+月球牛刷怪蛋 (Moon Cow Spawn Egg)
+
+【愚人节物品 - 24w14potato】
+琥珀宝石 (Amber Gem)
+琥珀块 (Block of Amber)
+马铃耶什，农民的传说之杖 (Potatiesh, Greatstaff of the Peasant)
+蝙薯刷怪蛋 (Batato Spawn Egg)
+烈毒马铃薯 (Venomous Potato)
+蛇铃薯 (Snektato)
+马铃薯锤 (Poisonous Potato Hammer)
+毒马铃薯鞘翅 (Poisonous Polytra)
+大脑 (Big Brain)
+薯饼 (Hash Browns)
+马铃薯传送门 (Potato Portal)
+传送门底座 (Pedestal)
+知识之薯 (Potato of Knowledge)
+金毒马铃薯 (Golden Poisonous Potato)
+毒光束 (Toxic Beam)
+马铃薯钩索 (Lashing Potato)
+一叉戟 (Dent)
+马铃薯电池 (Potato Battery)
+煎炸台 (Frying Table)
+切毒马铃薯机 (Poisonous Potato Cutter)
+马铃薯精炼炉 (Potato Refinery)
+悬浮马铃薯 (Floatato)
+悬浮马铃薯推进器 (Floatater)
+强力马铃薯 (Powerful Potato)
+强壮根茎 (Strong Roots)
+瘦弱根茎 (Weak Roots)
+马铃薯花 (Potato Flower)
+马铃薯芽 (Potato Bud)
+马铃薯茎柄 (Potato Stem)
+马铃薯木板 (Potato Planks)
+马铃薯木台阶 (Potato Slab)
+马铃薯木楼梯 (Potato Stairs)
+马铃薯木栅栏 (Potato Fence)
+马铃薯木栅栏门 (Potato Fence Gate)
+马铃薯木门 (Potato Door)
+马铃薯木活板门 (Potato Trapdoor)
+马铃薯木按钮 (Potato Button)
+马铃薯木压力板 (Potato Pressure Plate)
+马铃薯木告示牌 (Potato Sign)
+悬挂式马铃薯木告示牌 (Potato Hanging Sign)
+毒马铃薯植物 (Poisonous Potato Plant)
+马铃薯之眼 (Potato Eye)
+烫手洋芋 (Hot potato)
+马铃薯树叶 (Potato Leaves)
+
+【愚人节物品 - 25w14craftmine】
+维度控制器 (Dimension Control)
+矿境合成台 (Mine Crafter)
+Shazboots! (Shazboots!)
+天空盒 (Sky Box)
+天空 (Sky)
+音乐唱片 (Music Disc)
+微光之门 (Shimmering Door)
+矿境回访器 (Mine Revisitor)
+矿境传送方块 (Mine Travelling Block)
+矿境原料 (Mine Ingredient)
+出口之眼 (Eye of Exit)
+微光钥匙 (Shimmering Key)
+
+【未使用】
+红宝石 (Ruby)
+箭袋 (Quiver)
+芍药 (Paeonia)
+幽匿钳口 (Sculk Jaw)
+泥土台阶 (Dirt slab)
+失活的珊瑚块台阶 (Dead Coral Slab)
+皮革链甲 (Studded Armor)
+
+【仅创造】
+石化橡木台阶 (Petrified Oak Slab)
+
+【已移除】
+生鱼 (Raw Fish)
+熟鱼 (Cooked Fish)
+
+【仅Java版（旧）】
+齿轮 (Gear)
+马鞍 (Horse Saddle)
+
+【仅基岩版（旧）】
+下界反应核 (Nether Reactor Core)
+发光的黑曜石 (Glowing Obsidian)
+切石机 (Stonecutter)（旧版）
+萤火虫刷怪蛋 (Firefly Spawn Egg)
+铜制号角 (Copper Horn)
+故障叶 (leaves_carried)
+故障草 (grass_carried)
+
+【主世界】
+平原 (Plains)
+向日葵平原 (Sunflower Plains)
+森林 (Forest)
+繁花森林 (Flower Forest)
+繁茂的丘陵 (Wooded Hills)
+森林丘陵 (Forest Hills)
+桦木森林 (Birch Forest)
+桦木森林丘陵 (Birch Forest Hills)
+原始桦木森林 (Old Growth Birch Forest)
+高大桦木森林 (Tall Birch Forest)
+高大桦木丘陵 (Tall Birch Hills)
+针叶林 (Taiga)
+针叶林丘陵 (Taiga Hills)
+针叶林山地 (Taiga Mountains)
+原始松木针叶林 (Old Growth Pine Taiga)
+巨型针叶林 (Giant Tree Taiga)
+巨型针叶林丘陵 (Giant Tree Taiga Hills)
+原始云杉针叶林 (Old Growth Spruce Taiga)
+巨型云杉针叶林 (Giant Spruce Taiga)
+巨型云杉针叶林丘陵 (Giant Spruce Taiga Hills)
+沼泽 (Swamp)
+红树林沼泽 (Mangrove Swamp)
+沼泽丘陵 (Swamp Hills)
+丛林 (Jungle)
+竹林 (Bamboo Jungle)
+竹林丘陵 (Bamboo Jungle Hills)
+稀疏丛林 (Sparse Jungle)
+丛林边缘 (Jungle Edge)
+丛林丘陵 (Jungle Hills)
+丛林变种 (Modified Jungle)
+丛林边缘变种 (Modified Jungle Edge)
+热带草原 (Savanna)
+风袭热带草原 (Windswept Savanna)
+破碎的热带草原 (Shattered Savanna)
+热带高原 (Savanna Plateau)
+破碎的热带高原 (Shattered Savanna Plateau)
+黑森林 (Dark Forest)
+苍白之园 (Pale Garden)
+黑森林丘陵 (Dark Forest Hills)
+河流 (River)
+冻河 (Frozen River)
+风袭丘陵 (Windswept Hills)
+山地 (Mountains)
+峭壁 (Extreme Hills)
+风袭森林 (Windswept Forest)
+繁茂的山地 (Wooded Mountains)
+裸岩山峰 (Stony Peaks)
+风袭沙砾丘陵 (Windswept Gravelly Hills)
+沙砾山地 (Gravelly Mountains)
+沙砾山地+ (Gravelly Mountains+)
+峭壁变种+ (Extreme Hills+ M)
+冰封山峰 (Frozen Peaks)
+草甸 (Meadow)
+雪林 (Grove)
+尖峭山峰 (Jagged Peaks)
+积雪的山坡 (Snowy Slopes)
+樱花树林 (Cherry Grove)
+沙滩 (Beach)
+石岸 (Stony Shore)
+石滩 (Stone Beach)
+积雪沙滩 (Snowy Beach)
+寒冷沙滩 (Cold Beach)
+沙漠 (Desert)
+沙漠丘陵 (Desert Hills)
+沙漠湖泊 (Desert Lakes)
+恶地 (Badlands)
+平顶山 (Mesa)
+风蚀恶地 (Eroded Badlands)
+平顶山（岩柱）(Mesa (Bryce))
+恶地高原 (Badlands Plateau)
+平顶山高原 (Mesa Plateau)
+恶地高原变种 (Modified Badlands Plateau)
+疏林恶地 (Wooded Badlands)
+繁茂的恶地高原 (Wooded Badlands Plateau)
+繁茂的恶地高原变种 (Modified Wooded Badlands Plateau)
+积雪针叶林 (Snowy Taiga)
+冷针叶林 (Cold Taiga)
+积雪的针叶林丘陵 (Snowy Taiga Hills)
+积雪的针叶林山地 (Snowy Taiga Mountains)
+雪原 (Snowy Plains)
+积雪的冻原 (Snowy Tundra)
+冰原 (Ice Plains)
+雪山 (Snowy Mountains)
+冰山 (Ice Mountains)
+冰刺之地 (Ice Spikes)
+蘑菇岛 (Mushroom Fields)
+蘑菇岛岸 (Mushroom Fields Shore)
+
+【洞穴】
+溶洞 (Dripstone Caves)
+繁茂洞穴 (Lush Caves)
+深暗之域 (Deep Dark)
+硫黄洞穴 (Sulfur Caves)
+
+【海洋】
+海洋 (Ocean)
+暖水深海 (Deep Warm Ocean)
+暖水海洋 (Warm Ocean)
+温水海洋 (Lukewarm Ocean)
+冷水海洋 (Cold Ocean)
+冻洋 (Frozen Ocean)
+深海 (Deep Ocean)
+温水深海 (Deep Lukewarm Ocean)
+冷水深海 (Deep Cold Ocean)
+冰冻深海 (Deep Frozen Ocean)
+
+【下界】
+灵魂沙峡谷 (Soul Sand valley)
+绯红森林 (Crimson Forest)
+诡异森林 (Warped forest)
+下界荒地 (Nether Wastes)
+玄武岩三角洲 (Basalt Deltas)
+
+【末地】
+末地 (The End)
+
+【仅Java版】
+末地小型岛屿 (Small End Islands)
+末地内陆 (End Midlands)
+末地高地 (End Highlands)
+末地荒地 (End Barrens)
+
+【愚人节群系 - 20w14infinite】
+船间 (Between)
+为无暇应对无谓事物的玩家所准备的生物群系 (Biome For Player With No Time For Nonsense)
+形状 (Shapes)
+
+【愚人节群系 - 23w13a_or_b】
+月球 (The Moon)
+
+【愚人节群系 - 24w14potato】
+植物园 (Arboretum)
+腐败区 (Curruption)
+田野 (Fields)
+薯饼 (Hash)
+废土 (Wasteland)
+
+【愚人节群系 - 25w14craftmine】
+大厅 (Hub)
+
+【技术性（仅Java版）】
+虚空 (Void)
+
+【未使用（仅基岩版）】
+冻洋（旧版）(Legacy Frozen Ocean)
+
+【已移除】
+山地边缘 (Mountain Edge)
+冰原沙漠 (Ice Deserts)
+雨林 (Rain Forest)
+季节性森林 (Seasonal Forest)
+灌木丛地 (Shrubland)
+冻原 (Tundra)
+
+【可游玩的维度】
+主世界 (Overworld)
+下界 (The Nether)
+末地 (The End)
+
+【已移除的维度】
+天域 (Sky Dimension)
+
+【愚人节维度 - 20w14infinite】
+无限维度 (Infinite Dimensions)
+
+【愚人节维度 - 23w13a_or_b】
+月球 (The Moon)
+
+【愚人节维度 - 24w14potato】
+马铃薯维度 (Potato Dimension)
+
+【被动生物】
+牛 (Cow)
+哞菇 (Mooshroom)
+绵羊 (Sheep)
+猪 (Pig)
+鸡 (Chicken)
+兔子 (Rabbit)
+猫 (Cat)
+豹猫 (Ocelot)
+狐狸 (Fox)
+蝙蝠 (Bat)
+鹦鹉 (Parrot)
+马 (Horse)
+驴 (Donkey)
+骡 (Mule)
+僵尸马 (Zombie Horse)
+骷髅马 (Skeleton Horse)
+骆驼 (Camel)
+鲑鱼 (Salmon)
+热带鱼 (Tropical Fish)
+鳕鱼 (Cod)
+鱿鱼 (Squid)
+发光鱿鱼 (Glow Squid)
+美西螈 (Axolotl)
+青蛙 (Frog)
+蝌蚪 (Tadpole)
+海龟 (Turtle)
+悦灵 (Allay)
+嗅探兽 (Sniffer)
+炽足兽 (Strider)
+犰狳 (Armadillo)
+快乐恶魂 (Happy Ghast)
+村民 (Villager)
+流浪商人 (Wandering Trader)
+硫方怪 (Sulfur Cube)
+
+【中立生物】
+熊猫 (Panda)
+羊驼 (Llama)
+行商羊驼 (Trader Llama)
+蜜蜂 (Bee)
+猪灵 (Piglin)
+僵尸猪灵 (Zombified Piglin)
+鹦鹉螺 (Nautilus)（注：原文如此）
+僵尸鹦鹉螺 (Zombie Nautilus)
+北极熊 (Polar Bear)
+洞穴蜘蛛 (Cave Spider)
+蜘蛛 (Spider)
+海豚 (Dolphin)
+末影人 (Enderman)
+狼 (Wolf)
+
+【敌对生物】
+僵尸 (Zombie)
+溺尸 (Drowned)
+尸壳 (Husk)
+骷髅 (Skeleton)
+凋灵骷髅 (Wither Skeleton)
+流浪者 (Stray)
+沼骸 (Bogged)
+焦骸 (Parched)
+苦力怕 (Creeper)
+闪电苦力怕 (Charged Creeper)
+史莱姆 (Slime)
+守卫者 (Guardian)
+远古守卫者 (Elder Guardian)
+监守者 (Warden)
+蠹虫 (Silverfish)
+旋风人 (Breeze)
+幻翼 (Phantom)
+恼鬼 (Vex)
+女巫 (Witch)
+僵尸村民 (Zombie Villager)
+掠夺者 (Pillager)
+唤魔者 (Evoker)
+卫道士 (Vindicator)
+劫掠兽 (Ravager)
+疣猪兽 (Hoglin)
+僵尸疣猪兽 (Zoglin)
+猪灵蛮兵 (Piglin Brute)
+恶魂 (Ghast)
+烈焰人 (Blaze)
+岩浆怪 (Magma Cube)
+末影螨 (Endermite)
+潜影贝 (Shulker)
+鸡骑士 (Chicken Jockey)
+蜘蛛骑士 (Spider Jockey)
+骷髅骑手 (Skeleton Horseman)
+嘎枝 (Creaking)
+
+【Boss】
+凋灵 (Wither)
+末影龙 (Ender Dragon)
+
+【无差别攻击】
+山羊 (Goat)
+河豚 (Pufferfish)
+
+【效用生物】
+铜傀儡 (Copper Golem)
+铁傀儡 (Iron Golem)
+雪傀儡 (Snow Golem)
+
+【杂项】
+船 (Boat)
+矿车 (Minecart)
+运输矿车 (Minecart with Chest)
+命令方块矿车 (Minecart with Command Block)
+动力矿车 (Minecart with Furnace)
+漏斗矿车 (Minecart with Hopper)
+刷怪笼矿车 (Minecart with Monster Spawner)
+TNT矿车 (Minecart with TNT)
+盔甲架 (Armor Stand)
+玩家 (Player)
+
+【技术性实体】
+羊驼唾沫 (Llama Spit)
+被激活的TNT (Primed TNT)
+凋灵之首 (Wither Skull)
+闪电束 (Lightning Bolt)
+区域效果云 (Area Effect Cloud)
+箭 (Arrow)
+光灵箭 (Spectral Arrow)
+末影水晶 (End Crystal)
+唤魔者尖牙 (Evoker Fang)
+经验球 (Experience Orb)
+末影之眼 (Eye of Ender)
+下落的方块 (Falling Block)
+烟花火箭 (Firework Rocket)
+物品 (Item)
+物品展示框 (Item Frame)
+荧光物品展示框 (Glow Item Frame)
+火球 (Fireball)
+末影龙火球 (Dragon Fireball)
+小火球 (Small Fireball)
+拴绳结 (Leash Knot)
+画 (Painting)
+雪球 (Snowball)
+掷出的鸡蛋 (Thrown Egg)
+掷出的末影珍珠 (Thrown Ender Pearl)
+掷出的附魔之瓶 (Thrown Bottle o' Enchanting)
+药水 (Potion)（投掷型）
+三叉戟 (Trident)
+浮漂 (Fishing Bobber)
+风弹 (Wind Charge)
+不祥之物生成器 (Ominous Item Spawners)
+潜影贝导弹 (Shulker Bullet)
+
+【仅Java版（技术性）】
+标记 (Marker)
+方块展示实体 (Block Display)
+物品展示实体 (Item Display)
+文本展示实体 (Text Display)
+交互实体 (Interaction)
+玩家模型 (Mannequin)
+
+【仅基岩版和教育版】
+相机 (Camera)
+智能体 (Agent)
+被激活的水下TNT (Primed Underwater TNT)
+非玩家角色 (NPC)
+
+【已移除】
+MD3格式生物（仅Java版）(MD3 format mob)
+人类（仅Java版）(Human)
+萤火虫（仅基岩版）(Firefly)
+
+【未使用】
+杀手兔 (Killer Bunny)
+幻术师 (Illusioner)
+巨人 (Giant)
+远古守卫者幽灵（仅基岩版）(Elder Guardian Ghost)
+
+【愚人节相关 - 2.0】
+钻石鸡 (Diamond Chicken)
+红石虫 (Redstone Bug)
+马 (Cow Horse)（注：原文如此）
+设德兰矮种马 (Pony)
+
+【愚人节相关 - 2.0 和 15w14a】
+粉红凋灵 (Pink Wither)
+
+【愚人节相关 - 3D Shareware v1.34】
+技术迷苦力怕 (Nerd Creeper)
+
+【愚人节相关 - 15w14a】
+爱心傀儡 (Love Golem)
+微笑的苦力怕 (Smiling Creeper)
+
+【愚人节相关 - 23w13a_or_b】
+月球牛 (Moon Cow)
+光线追踪 (Ray Tracing)
+
+【愚人节相关 - 24w14potato】
+蝙薯 (Batato)
+瘟疫鲸台阶 (Plaguewhale Slab)
+毒鳍台阶 (Toxifin Slab)
+毒马铃薯僵尸 (Poisonous Potato Zombie)
+超级马铃薯怪 (Mega Spud)
+
+【愚人节相关 - 25w14craftmine】
+愤怒恶魂 (Angry Ghast)
+叛徒 (Traitor)
+
+【通用附魔】
+经验修补 (Mending)
+耐久 (Unbreaking)
+消失诅咒 (Curse of Vanishing)
+
+【工具附魔】
+时运 (Fortune)
+精准采集 (Silk Touch)
+饵钓 (Lure)
+海之眷顾 (Luck of the Sea)
+效率 (Efficiency)
+
+【盔甲附魔】
+保护 (Protection)
+火焰保护 (Fire Protection)
+摔落缓冲 (Feather Falling)
+爆炸保护 (Blast Protection)
+弹射物保护 (Projectile Protection)
+冰霜行者 (Frost Walker)
+绑定诅咒 (Curse of Binding)
+灵魂疾行 (Soul Speed)
+迅捷潜行 (Swift Sneak)
+荆棘 (Thorns)
+水下呼吸 (Respiration)
+水下速掘 (Aqua Affinity)
+深海探索者 (Depth Strider)
+
+【武器附魔】
+无限 (Infinity)
+抢夺 (Looting)
+火矢 (Flame)
+横扫之刃 (Sweeping Edge)
+忠诚 (Loyalty)
+锋利 (Sharpness)
+亡灵杀手 (Smite)
+节肢杀手 (Bane of Arthropods)
+击退 (Knockback)
+火焰附加 (Fire Aspect)
+引雷 (Channeling)
+激流 (Riptide)
+穿刺 (Impaling)
+多重射击 (Multishot)
+力量 (Power)
+冲击 (Punch)
+穿透 (Piercing)
+快速装填 (Quick Charge)
+致密 (Density)
+破甲 (Breach)
+风爆 (Wind Burst)
+突进 (Lunge)
+
+【仅战斗测试】
+劈裂 (Cleaving)
+
+【增益效果】
+饱和 (Saturation)
+村庄英雄 (Hero of the Village)
+幸运 (Luck)
+海豚的恩惠 (Dolphin's Grace)
+潮涌能量 (Conduit Power)
+抗火 (Fire Resistance)
+缓降 (Slow Falling)
+急迫 (Haste)
+抗性提升 (Resistance)
+力量 (Strength)
+伤害吸收 (Absorption)
+生命恢复 (Regeneration)
+生命提升 (Health Boost)
+水下呼吸 (Water Breathing)
+瞬间治疗 (Instant Health)
+速度 (Speed)
+跳跃提升 (Jump Boost)
+夜视 (Night Vision)
+隐身 (Invisibility)
+
+【中性效果】
+不祥之兆 (Bad Omen)
+袭击之兆 (Raid Omen)
+试炼之兆 (Trial Omen)
+发光 (Glowing)
+
+【负面效果】
+霉运 (Bad Luck)
+黑暗 (Darkness)
+寄生 (Infested)
+渗浆 (Oozing)
+盘丝 (Weaving)
+蓄风 (Wind Charged)
+凋零 (Wither)
+反胃 (Nausea)
+缓慢 (Slowness)
+饥饿 (Hunger)
+飘浮 (Levitation)
+失明 (Blindness)
+瞬间伤害 (Instant Damage)
+挖掘疲劳 (Mining Fatigue)
+虚弱 (Weakness)
+中毒 (Poison)
+
+【愚人节相关 - 23w13a_or_b】
+变小 (Small)
+变大 (Big)
+
+【愚人节相关 - 24w14potato】
+非常滑 (It's very slippery)
+胶着 (Sticky)
+
+【愚人节相关 - 25w14craftmine】
+Shazboots! (Shazboots!)
+
+【存储】
+大型箱子 (Large Chest)
+大型陷阱箱子 (Large trapped Chest)
+
+【传送门】
+下界传送门 (Nether Portal)
+末地传送门 (End Portal)
+
+【范围效果】
+信标金字塔 (Beacon Pyramid)
+潮涌框架 (Conduit Frame)
+
+【愚人节相关 - 23w13a_or_b】
+异界传送门 (Other Portal)
+
+【已移除（仅携带版）】
+下界反应器 (Nether Reactor)
+
+【主世界】
+巨型蘑菇 (Huge Mushroom)
+沙漠水井 (Desert Well)
+沙漠神殿 (Desert Pyramid)
+丛林神庙 (Jungle Pyramid)
+海底神殿 (Ocean Monument)
+村庄 (Village)
+林地府邸 (Woodland Mansion)
+雪屋 (Igloo)
+沼泽小屋 (Swamp Hut)
+废弃矿井 (Mineshaft)
+地牢 (Dungeon)
+冰刺 (Ice Spike)
+生苔的巨石 (Mossy Cobblestone Boulder)
+要塞 (Stronghold)
+海底废墟 (Ocean Ruins)
+掠夺者前哨站 (Pillager Outpost)
+化石 (Fossils)
+沉船 (Shipwreck)
+紫晶洞 (Amethyst Geode)
+树木 (Tree)
+橡树 (Oak)
+云杉 (Spruce)
+白桦 (Birch)
+丛林树 (Jungle Tree)
+金合欢树 (Acacia)
+深色橡树 (Dark Oak)
+红树 (Mangrove)
+樱花树 (Cherry Blossom Tree)
+杜鹃树 (Azalea Tree)
+苍白橡树 (Pale Oak Tree)
+埋藏的宝藏 (Buried Treasure)
+珊瑚礁 (Coral Reef)
+冰山 (Iceberg)
+远古城市 (Ancient City)
+水涌泉 (Water Spring)
+古迹废墟 (Trail Ruins)
+试炼密室 (Trial Chambers)
+熔岩湖 (Lava Lake)
+
+【世界生成（主世界）】
+矿脉 (Ore Vein)
+岩柱 (Bryce Pillar)
+含水层 (Aquifer)
+浮岛 (Floating Island)
+
+【下界】
+下界要塞 (Nether Fortress)
+下界化石 (Nether Fossil)
+玄武岩柱 (Basalt Pillar)
+堡垒遗迹 (Bastion Remnant)
+巨型下界菌 (Huge Fungus)
+玄武岩石柱林 (Basalt Column)
+荧石堆 (Glowstone Blob)
+
+【世界生成（下界）】
+熔岩海 (Lava Sea)
+
+【下界 & 主世界】
+废弃传送门 (Ruined Portal)
+团簇 (Blob)
+峡谷 (Canyon)
+洞穴 (Cave)
+熔岩涌泉 (Lava Spring)
+
+【末地】
+返回传送门 (Exit portal)
+末地浮岛 (End Island)
+末地平台 (End Platform)
+末地折跃门 (End Gateway Portal)
+末地城 (End Cities)
+末地船 (End Ship)
+黑曜石柱 (Obsidian Pillar / End Spike)
+紫颂树 (Chorus Tree)
+
+【愚人节相关 - 23w13a_or_b】
+月球基地 (Lunar Base)
+
+【已移除】
+湖泊 (Water Lake)
+
+【仅Java版】
+红砖块金字塔 (Brick Pyramid)
+Indev 房子 (Indev House)
+黑曜石墙 (Obsidian Wall)
+大树 (Big Tree)
+玻璃柱 (Glass Pillars)
+
+【移动】
+向前移动 (Walk Forwards)
+向后移动 (Walk Backwards)
+向左移动 (Strafe Left)
+向右移动 (Strafe Right)
+潜行 (Sneak)
+疾跑 (Sprint)
+跳跃 (Jump)
+
+【物品栏】
+丢弃所选物品 (Drop Selected Item)
+交换手中的物品 (Swap Item In Hands)
+开启/关闭物品栏 (Open/Close Inventory)
+快捷栏1-9 (Hotbar Slot 1-9)
+
+【游戏内容】
+使用物品/放置方块 (Use Item/Place Block)
+攻击/摧毁 (Attack/Destroy)
+选取方块 (Pick Block)
+
+【实用功能】
+显示F3快捷键列表 (Show This List)
+清空聊天记录 (Clear Chat)
+在当前模式和旁观模式间切换 (Cycle previous gamemode <-> spectator)
+暂停（不显示菜单） (Pause Without Pause Menu)
+复制位置/游戏崩溃 (Copy location / Crash the Game)
+打开游戏模式切换器 (Open game mode switcher)
+
+【高级功能】
+显示高级提示框 (Advanced Tooltips)
+显示判定箱 (Show Hitboxes)
+显示区块边界 (Show Chunk Boundaries)
+将实体或方块的数据复制到剪贴板 (Copy Entity or Block Data to Clipboard)
+给予该方块并附带其NBT标签 (Give the Block with Its NBT Tag)
+
+【多人游戏】
+打开聊天栏 (Open Chat)
+玩家列表 (List Players)
+输入命令 (Open Command)
+复述功能 (Narrator)
+
+【创造模式】
+保存物品工具栏 (Save Toolbar Activator)
+加载物品工具栏 (Load Toolbar Activator)
+
+【重加载】
+重新加载区块 (Reload Chunk)
+重新加载资源包 (Reload Resource Packs)
+在渲染距离间循环 (Cycle Render Distance)
+
+【杂项】
+全屏显示切换 (Toggle Fullscreen)
+切换电影视角 (Toggle Cinematic Camera)
+切换视角 (Toggle Perspective)
+截图 (Take Screenshot)
+进度 (Advancement)
+高亮玩家（旁观者） (Highlight Players(Spectators))
+
+【愚人节相关 - 3D Shareware v1.34】
+老板模式 (Boss Mode)
+
+【基础概念】
+工具 (Tool)
+斧 (Axe)
+镐 (Pickaxe)
+锹 (Shovel)
+锄 (Hoe)
+剑 (Sword)
+矛 (Spear)
+结构 (Structures)
+地物 (Features)
+拼图 (Jigsaw)
+属性 (Attribute)
+维度 (Dimension)
+生物群系 (Biome)
+方块 (Block)
+实体 (Entity)
+盔甲 (Armor)
+物品 (Item)
+方块实体 (Block Entity / Tile Entity)
+玩家实体 (EntityPlayer)
+生物 (Mobile Entity)
+
+【名词术语】
+配方 (Recipes)
+配方书 (Recipe book)
+受击后伤害免疫 (Post Hit Damage Immunity)
+着色器 (Shader)
+伤害 (Damage)
+进度 (Advancements)
+成就 (Achievements)
+
+【世界相关】
+亮度 (Light)
+方块光照 (Block Light)
+天空光照 (Sky Light)
+坐标 (Coordinates)
+区块 (Chunk)
+子区块 (Subchunk)
+强加载区块 (Entity Processing Chunk)
+弱加载区块 (Lazy Processing Chunk)
+加载边界区块 (Loading Border Chunk)
+种子 (Seed)
+爆炸 (Explosion)
+
+【物品相关】
+合成 (Crafting)
+烧炼 (Smelting)
+药水酿造 (Brewing)
+稀有度 (Rarity)
+物品耐久 (Item Durability)
+燃烧时间 (Burning Time)
+食物 (Food)
+
+【方块相关】
+硬度 (Hardness)
+爆炸抗性 (Blast resistance)
+氧化 (Oxidation)
+挖掘 (Breaking)
+方块状态 (Block States)
+含水 (Waterlogging)
+含雪 (Snowlogging)
+可替代 (Replaceable)
+
+【实体相关】
+生命 (Health)
+重力 (Gravity)
+死亡消息 (Death Message)
+繁殖 (Breeding)
+生成 (Spawn)
+状态效果 (Status Effect)
+掉落物 (Drops)
+常见掉落物 (Common drops)
+稀有掉落物 (Rare drops)
+装备掉落物 (Equipment drops)
+
+【战斗相关】
+盔甲机制 (Armor Mechanics)
+双持 (Dual Wield)
+近战攻击 (Melee Attack)
+暴击 (Critical Hit / Critical Attack)
+击退攻击 (Knockback Attack)
+横扫攻击 (Sweeping Attack)
+攻击冷却 (Attack cooldown)
+轻击 (Weak Attack)
+重击 (Strong Attack)
+
+【数据相关】
+函数 (Function)
+协议版本 (Protocol Version Number)
+命名空间ID (Namespaced Identifier)
+标签 (Tag)
+
+【仅Java版】
+战利品表 (Loot Table)
+谓词 (Predicate)
+扁平化 (The Flattening)
+数据组件 (Data Component)
+物品堆叠组件 (Item Stack Component)
+方块实体组件 (Block Entity Component)
+实体组件 (Entity Component)
+数据版本 / 世界版本 (Data Version / World Version)
+
+【仅基岩版】
+物品组件 (Item Components)
+
+【游戏规则】
+游戏规则 (Game Rule)
+广播命令方块输出 (Broadcast command block output)
+通告管理员命令 (Broadcast admin commands)
+发送命令反馈 (Send command feedback)
+进度通知 (Announce advancements)
+显示死亡消息 (Show death messages)
+方块掉落 (Drop blocks)
+在方块交互爆炸中，一些方块不会掉落战利品 (In block interaction explosions, some blocks won't drop thei)
+非生物实体掉落 (Drop entity equipment)
+生物战利品掉落 (Drop mob loot)
+在生物爆炸中，一些方块不会掉落战利品 (In mob explosions, some blocks won't drop their loot)
+弹射物能否破坏方块 (Projectiles can break blocks)
+在TNT爆炸中，一些方块不会掉落战利品 (In TNT explosions, some blocks won't drop their loot)
+允许进入下界 (Allow Nether)
+启用命令方块 (Enable Command Blocks)
+全局声音事件 (Global sound events)
+命令修改方块数量限制 (Command modification block limit)
+命令上下文数量限制 (Command context limit)
+命令连锁执行数量限制 (Command chain size limit)
+矿车最大速度 (Minecart max speed)
+简化调试信息 (Reduce debug info)
+
+【已移除（游戏规则）】
+禁用袭击 (Disable raids)
+禁用鞘翅移动检测 (Disable elytra movement check)
+禁用玩家移动检测 (Disable player movement check)
+允许火在远离玩家处蔓延 (Tick fire away from players)
+出生区块半径 (Spawn chunk radius)
+gameLoopFunction (gameLoopFunction)
+被骑乘的实体能否使用传送门 (Entities with passengers can use portals)
+初始地图 (doStartWithMap)
+
+【状态】
+潜行 (Sneaking)
+飞行 (Flying)
+移动 (Movement)
+疾跑 (Sprinting)
+游泳 (Swimming)
+爬行 (Crawling)
+滑翔 (Gliding)
+跳跃 (Jumping)
+
+【模式】
+生存模式 (Survival Mode)
+创造模式 (Creative mode)
+冒险模式 (Adventure Mode)
+极限模式 (Hardcore mode)
+旁观模式 (Spectator mode)
+演示模式 (Demo mode)
+
+【附魔】
+魔咒保护系数 (Enchantment Protection Factor)
+
+【统计】
+MSPT (Millisecond Per Tick)
+TPS (Ticks per Second)
+
+【饥饿相关】
+饥饿 (Hunger)
+饥饿值 (Hunger Value)
+饱和度 (Saturation)
+食物计刻表 (Food Tick Timer)
+饥饿等级 (Food Exhaustion Level)
+
+【交换机制】
+以物易物 (Bartering)
+交易 (Trading)
+交易（流浪商人） (Trading (Wandering Trader))
+职业等级 (level)
+石徽章 (stone (novice))
+铁徽章 (iron (apprentice))
+金徽章 (gold (journeyman))
+绿宝石徽章 (emerald (expert))
+钻石徽章 (diamond (master))
+
+【世界类型】
+默认 (Default)
+超平坦世界 (Superflat)
+巨型生物群系 (Large Biomes)（仅Java版）
+自选世界类型 / 单一生物群系 (Buffet / Single Biome)（仅Java版）
+调试模式 (Debug mode)（仅Java版）
+放大化 (Amplified)（仅Java版和原主机版）
+冬天模式 (Winter Mode)（已移除）
+自定义 (Customized)（已移除）
+旧世界类型 (Old)（已移除）
+
+【昼夜相关】
+昼夜更替 (Day-Night Cycle / Daylight Cycle)
+云 (Cloud)
+星星 (Star)
+月亮 (Moon)
+月相 (Phases)
+
+【天气】
+降雨 (Rain)
+降雪 (Snowfall)
+雷暴 (Thunderstorm)
+
+【特殊事件】
+袭击 (Raid)
+灾厄巡逻队 (Patrol)
+僵尸围城 (Zombie Siege)
+不祥事件 (Ominous Event)
+
+【游戏底层相关】
+游戏刻 (Game Tick)
+随机刻 (Random Tick)
+计划刻 (Scheduled Tick)
+区块刻 (Chunk Tick)
+刻 (Tick)
+红石刻 (Redstone Tick)（仅基岩版）
+
+【游戏命令】
+命令 (Command)
+/advancement (/advancement)
+/worldborder (/worldborder)
+/kill (/kill)
+/seed (/seed)
+/locate (/locate)
+/effect (/effect)
+/summon (/summon)
+/give (/give)
+/time (/time)
+/gamerule (/gamerule)
+/help (/help)
+/difficulty (/difficulty)
+/xp (/xp)
+/fill (/fill)
+/tag (/tag)
+/msg (/msg)
+/execute (/execute)
+/place (/place)
+/clone (/clone)
+/gamemode (/gamemode)
+权限等级 (Permission level)
+目标选择器 (Target Selector)
+
+【愚人节命令】
+/debugdim (/debugdim)
+/warp (/warp)
+
+【已移除命令】
+/placefeature (/placefeature)
+/testfor (/testfor)
+/entitydata (/entitydata)
+/blockdata (/blockdata)
+
+【多人游戏相关】
+多人游戏 (Multiplayer)
+服务器 (Server)
+Realms (Realms)
+聊天 (Chat)
+
+【游戏版本】
+Java 版 (Java Edition)
+基岩版 (Bedrock Edition)
+中国版 (China Edition)
+教育版 (Education Edition)
+携带版 (Pocket Edition)
+MinecraftEdu (MinecraftEdu)
+原主机版 (Legacy Console Edition)
+树莓派版 (Pi Edition)
+Minecraft 4k (Minecraft 4k)
+New Nintendo 3DS 版 (New Nintendo 3DS Edition)
+
+【胜利屏幕】
+终末之诗 (End Poem)
+鸣谢名单 (Credits and Attribution Screen)
+引言 (Quote)
+
+【其它】
+快捷栏 (Hotbar)
+难度 (Difficulty)
+世界边界 (World Border)
+Programmer Art/Classic Textures (Programmer Art/Classic Textures)
+虚空 (Void)
+物品栏 (Inventory)
+区域难度 (Regional Difficulty)
+副区域难度 (Clamped Regional Difficulty)
+温度 (Temperature)
+箱子战利品 (Chest loot)
+氛围 (Mood)
+环境音效 (Ambience)
+包 (Pack)
+数据包 (Data Pack)
+资源包 (Resource Pack)
+纹理包 (Texture Pack)
+附加包 (Add-on)
+行为包 (Behavior packs)
+混搭包 (Mash-up pack)
+DLC (DLC)
+皮肤包 (Skin pack)
+模组 (Modifications)
+插件 (Plugins)
+语言 (Language)
+平视显示器 (Heads-up display)
+第三人称视角 (Third person view)
+弹窗 (Toast)
+教学提示 (Tutorial hints)
+音乐 (Music)
+闪烁标语 (Splash)
+Boss 栏 (Bossbar)
+
+【仅Java版】
+洞穴与山崖预览数据包 (Cave & Cliffs Preview Data Pack)
+实验性内容 (Experiments)
+统计信息 (Statistic)
+
+【仅基岩版和教育版】
+RenderDragon (RenderDragon)
+
+【仅基岩版】
+实验性玩法 (Experimental Gameplay)
+市场 (Marketplace)
+Minecoin (Minecoin)
+基岩版编辑器 (Bedrock Editor)
+
+【仅原主机版】
+世界大小 (World Size)
+
+【愚人节相关 - 2.0】
+聊天气泡 (Speech Bubbles)
+超级敌对模式 (Super Hostile Mode)
+版本 (Version)
+
+【愚人节相关 - 3D Shareware v1.34】
+作弊码 (Cheat Codes)
+
+【愚人节相关 - 24w14potato】
+马铃薯之诗 (Potato Poem)

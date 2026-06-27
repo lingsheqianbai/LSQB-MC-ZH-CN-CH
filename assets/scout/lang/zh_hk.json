@@ -1,0 +1,14 @@
+{
+  "lib39:enable_enhanced_lang": true,
+  "itemGroup.scout.itemgroup": "Scout",
+  "item.scout": {
+    "tanned_leather": "鞣製皮革",
+    "satchel_strap": "背包帶",
+    "satchel": "背包",
+    "upgraded_satchel": "升級版背包",
+    "pouch": "荷包",
+    "upgraded_pouch": "升級版荷包"
+  },
+  "trinkets.slot.legs.pouch": "荷包",
+  "tooltip.scout.slots": "可存放 {} 個物品"
+}
