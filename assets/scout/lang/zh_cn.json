@@ -1,14 +1,12 @@
 {
-  "lib39:enable_enhanced_lang": true,
   "itemGroup.scout.itemgroup": "Scout",
-  "item.scout": {
-    "tanned_leather": "鞣制皮革",
-    "satchel_strap": "背包带",
-    "satchel": "背包",
-    "upgraded_satchel": "升级版背包",
-    "pouch": "荷包",
-    "upgraded_pouch": "升级版荷包"
-  },
+  "item.scout.tanned_leather": "鞣制皮革",
+  "item.scout.satchel_strap": "背包带",
+  "item.scout.satchel": "背包",
+  "item.scout.upgraded_satchel": "升级版背包",
+  "item.scout.pouch": "荷包",
+  "item.scout.upgraded_pouch": "升级版荷包",
+  "trinkets.slot.chest.satchel": "背包",
   "trinkets.slot.legs.pouch": "荷包",
-  "tooltip.scout.slots": "可存放 {} 个物品"
+  "tooltip.scout.slots": "可存放 %s 个物品"
 }
